@@ -35,6 +35,11 @@ BACKEND_ALIASES = {
     'arangodb': 'celery.backends.arangodb:ArangoDbBackend',
     's3': 'celery.backends.s3:S3Backend',
     'gs': 'celery.backends.gcs:GCSBackend',
+    'nats': 'celery.backends.nats:NatsKVBackend',
+    'nats+kv': 'celery.backends.nats:NatsKVBackend',
+    'nats+object': 'celery.backends.nats:NatsObjectBackend',
+    'nats+hybrid': 'celery.backends.nats:NatsHybridBackend',
+    'nats+rpc': 'celery.backends.nats:NatsRPCBackend',
 }
 
 
